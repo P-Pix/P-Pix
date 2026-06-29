@@ -129,12 +129,10 @@ J’accorde beaucoup d’importance aux README, à la documentation technique, a
 
 ## Statistiques GitHub
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=P-Pix&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=P-Pix&layout=compact&theme=github_dark&hide_border=true" alt="Langages principaux" />
-
-</div>
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=P-Pix&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=P-Pix&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Top languages" />
+</p>
 
 ---
 

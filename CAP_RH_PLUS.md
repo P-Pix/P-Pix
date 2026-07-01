@@ -1,4 +1,4 @@
-# Cap RH+ — Étude de cas publique et anonymisée
+# Cap RH+ - Étude de cas publique et anonymisée
 
 > Projet professionnel réalisé à l’ARS Normandie.  
 > Cette page présente l’architecture, les objectifs et les apports du projet sans publier de données confidentielles.

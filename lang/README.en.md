@@ -1,73 +1,55 @@
-<div align="center">
-
-<img src="../image/PP.png" alt="Guillaume Lemonnier portrait" width="155" />
-
 # Guillaume LEMONNIER
 
-### Full-stack developer focused on healthcare, data and business applications
+## Full-stack developer · C++20 / Linux systems · Data & healthcare software
 
-**English** · [Français](./README.fr.md) · [Español](./README.es.md)
+I design and build software from end to end: requirements analysis, UI/UX mockups, architecture, database design, API, frontend, backend, tests, documentation, production delivery and user support.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-p--pix.github.io-0A66C2?style=for-the-badge)](https://p-pix.github.io/)
-[![GitHub](https://img.shields.io/badge/GitHub-P--Pix-181717?style=for-the-badge&logo=github)](https://github.com/P-Pix)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Guillaume%20Lemonnier-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/lemonnier-guillaume/)
-
-</div>
+My profile connects two complementary areas: full-stack business software and modern C++ development focused on Linux, networking, protocols, performance and industrial-style systems.
 
 ---
 
-## About
+## Profile
 
-I am a computer scientist with a hybrid profile: **full-stack development**, **data / AI**, **PostgreSQL** and **native C++ software**.
+I am a software developer with a hybrid background in full-stack development, C++, Linux, data / AI, PostgreSQL and business software in sensitive environments.
 
-My main focus is to build concrete, maintainable tools for constrained environments, especially around business applications, healthcare, automation and data-driven workflows.
+My main strength is turning a real operational need into a usable product. I can talk with users, understand workflows, create mockups, design the architecture, structure the data, implement the application, test it, document it and support it after delivery.
 
-My most representative professional project is **Cap RH+**, an end-to-end HR business application developed at ARS Normandie. It involved user needs analysis, frontend development, Node.js/Express backend, Excel/CSV data pipelines, permissions, XLSX exports, automated emails, tests, documentation and production support.
-
----
-
-## Main skills
-
-| Area | Skills |
-|---|---|
-| Business applications | Requirements analysis, workflows, admin interfaces, exports, documentation, support. |
-| Frontend | JavaScript/TypeScript, React, HTML/CSS, business tables, modals, user interfaces. |
-| Backend / API | Node.js, Express, FastAPI, REST routes, sessions, middleware, services, logs. |
-| Data | PostgreSQL, Excel, CSV, JSON, import scripts, normalization, XLSX exports. |
-| Native software | C++, GTK/GTKmm, Qt basics, CMake, filesystem, sockets, desktop applications. |
-| AI / data science | NLP, information extraction, graphs, explainability, Python pipelines. |
-| Quality | Refactoring, README writing, Doxygen/JSDoc, tests, layered architecture. |
+I am currently strengthening my C++ portfolio around topics close to industrial software: Linux sockets, text and binary protocols, telemetry, simulated drivers, multithreaded queues, high-performance binary formats, replay tools, CLI applications and automated tests.
 
 ---
 
-## Featured projects
+## Technical positioning
 
-| Project | Stack | Technical value |
-|---|---|---|
-| [**Cap RH+**](../CAP_RH_PLUS.md) | JavaScript, Node.js, Express, Excel/CSV, API, tests | End-to-end enterprise project built at ARS Normandie: HR business app, data imports, permissions, XLSX exports, emails, tests, documentation and production support. |
-| [**ScanGUI**](https://github.com/P-Pix/ScanGUI) | C++, GTKmm, local HTTP, PostgreSQL, CMake | Modernization of an old desktop project: layered architecture, local REST API, framework-free C++ HTTP server, PostgreSQL indexing and Doxygen documentation. |
-| [**Core-CHU**](https://github.com/P-Pix/Core-CHU) | Python, FastAPI, TypeScript, PostgreSQL, Docker | Modular healthcare platform prototype focused on security, RBAC, business modules and sensitive environments. |
-| [**ChatLegalGPT**](https://github.com/P-Pix/ChatLegalGPT) | Python, generative AI, web interface | Experimental AI assistant for French legal question answering. |
-| [**Medical AI copilot**](https://github.com/P-Pix/Copilote-IA-de-compr-hension-et-r-daction-de-comptes-rendus-m-dicaux) | Python, React, NLP | Full-stack application for analyzing medical reports and assisting structured summary generation. |
-| [**Modern Paint Local**](https://github.com/P-Pix/Modern_paint_local) | HTML, CSS, JavaScript | Frontend-only local image manipulation tool designed to run without a backend. |
-| [**meta-descripteur-dataset-graphs**](https://github.com/P-Pix/meta-descripteur-dataset-graphs) | Python, graphs, data science | Work around graph datasets, meta-descriptors and explainability. |
+- **C++ / Linux systems**: C++20, CMake, RAII, smart pointers, sockets, CLI tools, binary parsing, CRC, logs, multithreading.
+- **Networking & protocols**: TCP/UDP servers, command/control protocols, CLI clients, replay tools, lightweight HTTP monitoring.
+- **Embedded-style / hardware**: simulated devices, command/response protocols, timeouts, retries, mocks, Arduino Uno prototyping.
+- **Full-stack applications**: JavaScript/TypeScript, React, Node.js, Express, FastAPI, REST APIs, admin screens and exports.
+- **Data**: PostgreSQL, Excel/CSV/JSON, import/export pipelines, normalization, XLSX generation.
+- **Product design**: requirements analysis, user interviews, Excalidraw mockups, workflows, UI/UX simplification.
 
 ---
 
-## What my projects demonstrate
+## C++ repositories to check
 
-- Ability to build complete tools from user needs to production support and documentation.
-- Ability to work with business data coming from imperfect or historical files.
-- Ability to structure applications with frontend, backend, services, tests and documentation.
-- Interest in clear and pragmatic architectures.
-- Interest in sensitive domains: healthcare, privacy, internal tools and data quality.
-- Hybrid culture across web development, data, AI and native C++ software.
+- [cpp-space-telemetry-ground-station](https://github.com/P-Pix/cpp-space-telemetry-ground-station) — simulated telemetry ground station using TCP/UDP, binary frames, CRC, multithreading and replay.
+- [cpp-embedded-device-driver-simulator](https://github.com/P-Pix/cpp-embedded-device-driver-simulator) — C++ driver-style abstraction communicating with a simulated embedded device over a binary protocol.
+- [cpp-high-performance-binary-log-recorder](https://github.com/P-Pix/cpp-high-performance-binary-log-recorder) — high-performance software black box with producer/consumer queue, binary writer, CSV/JSON export and benchmark.
+- [cpp-mission-control-protocol-server](https://github.com/P-Pix/cpp-mission-control-protocol-server) — multi-client TCP command/control server with authentication, CLI client and HTTP monitoring.
+- [ScanGUI](https://github.com/P-Pix/ScanGUI) — modernized C++ desktop application with CMake, GTKmm, local API and PostgreSQL.
+
+---
+
+## Main professional project
+
+[Cap RH+](../CAP_RH_PLUS.md) is my most representative professional project: an end-to-end HR business application built in a public healthcare environment.
+
+The project covers requirements understanding, functional analysis, screen design, frontend/backend development, Excel/CSV data preparation, permissions, XLSX exports, email automation, tests, documentation and user support.
 
 ---
 
 ## Contact
 
-- Portfolio: [p-pix.github.io](https://p-pix.github.io/)
-- GitHub: [github.com/P-Pix](https://github.com/P-Pix)
-- LinkedIn: [linkedin.com/in/lemonnier-guillaume](https://www.linkedin.com/in/lemonnier-guillaume/)
-- Email: [lemonnier.guillaume.pro@gmail.com](mailto:lemonnier.guillaume.pro@gmail.com)
+- Portfolio: https://p-pix.github.io/
+- GitHub: https://github.com/P-Pix
+- LinkedIn: https://www.linkedin.com/in/lemonnier-guillaume/
+- Email: lemonnier.guillaume.pro@gmail.com

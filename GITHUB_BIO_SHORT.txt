@@ -1,0 +1,1 @@
+Full-stack developer building end-to-end business apps and C++20/Linux system-oriented projects: telemetry, simulated drivers, binary logging, protocol servers. Healthcare/data background, Arduino Uno prototyping.

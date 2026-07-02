@@ -1,4 +1,4 @@
-# Cap RH+ - Étude de cas publique et anonymisée
+# Cap RH+ — Étude de cas publique et anonymisée
 
 > Projet professionnel réalisé à l’ARS Normandie.  
 > Cette page présente l’architecture, les objectifs et les apports du projet sans publier de données confidentielles.
@@ -355,3 +355,48 @@ Une application utilisée en campagne doit être compréhensible et supportable.
 - Commentaires orientés maintenance.
 - Logs et diagnostics.
 - Gestion des cas limites de données.
+
+---
+
+## Limites assumées
+
+Le projet a été conçu pour un besoin interne précis. Certaines décisions techniques reflètent ce contexte : simplicité de déploiement, environnement fermé, données issues de fichiers, priorité à l’usage métier et contraintes de calendrier.
+
+Limites assumées :
+
+- pas de publication du code complet ;
+- pas de données réelles dans la présentation publique ;
+- stockage runtime principalement fichier/JSON ;
+- frontend sans framework lourd ;
+- architecture pensée pour un usage interne plutôt qu’un produit SaaS générique.
+
+Ces choix ne sont pas des oublis : ils correspondent au contexte du projet et à la nécessité de livrer un outil fonctionnel, maintenable et adapté à l’environnement.
+
+---
+
+## Évolutions possibles
+
+Si le projet devait être généralisé ou industrialisé davantage, les évolutions pertinentes seraient :
+
+- migration du frontend vers React ou Vue pour faciliter la maintenance à grande échelle ;
+- stockage PostgreSQL pour historiser les campagnes ;
+- authentification LDAP / SSO ;
+- audit trail plus complet ;
+- workflow de validation configurable ;
+- dashboard administrateur plus analytique ;
+- CI/CD interne ;
+- packaging reproductible ;
+- anonymisation automatique de jeux de données de démonstration ;
+- génération de documentation technique automatique.
+
+---
+
+## Formulation courte pour CV ou profil
+
+> **Cap RH+** — Application métier RH développée de bout en bout à l’ARS Normandie : recueil du besoin, frontend JavaScript, backend Node.js/Express, pipeline d’import Excel/CSV, gestion des droits, sessions, exports XLSX, mails automatisés, tests, documentation et mise en production en environnement confidentiel.
+
+---
+
+## Confidentialité
+
+Cette page ne contient aucune donnée RH réelle. Les noms, emails, montants, exports, fichiers de campagne, configurations, logs et chemins internes ne sont pas publiés. Le projet est présenté comme une étude de cas professionnelle anonymisée.

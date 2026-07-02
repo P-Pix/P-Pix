@@ -4,9 +4,11 @@
 
 # Guillaume LEMONNIER
 
-### Développeur full-stack orienté santé, data, automatisation et logiciels métier
+### Full-stack developer · C++20 / Linux systems · Data & healthcare software
 
-Je conçois des applications utiles en environnement contraint : interfaces web, API, traitements de données, PostgreSQL, automatisation, outils internes, prototypes IA et logiciels natifs C++.
+Je conçois des logiciels **de bout en bout** : analyse du besoin, maquettes UI/UX, architecture, base de données, API, frontend, backend, tests, documentation, mise en production et support utilisateur.
+
+Mon profil relie deux univers complémentaires : le **développement full-stack métier** et le **C++ moderne orienté Linux, réseau, protocoles, performance et systèmes industriels**.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-p--pix.github.io-0A66C2?style=for-the-badge)](https://p-pix.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-P--Pix-181717?style=for-the-badge&logo=github)](https://github.com/P-Pix)
@@ -21,25 +23,27 @@ Je conçois des applications utiles en environnement contraint : interfaces web,
 
 ## À propos
 
-Je suis informaticien avec un profil hybride : **développement full-stack**, **data / IA**, **PostgreSQL** et **logiciel natif C++**. Mon fil rouge est simple : transformer des besoins métiers concrets en outils utilisables, maintenables et documentés.
+Je suis développeur avec un profil hybride : **full-stack**, **C++**, **Linux**, **data / IA**, **PostgreSQL** et **logiciels métier en environnement sensible**.
 
-Mon contexte professionnel est fortement orienté secteur public / santé. Cela influence ma manière de concevoir les logiciels : déploiement sobre, confidentialité, robustesse, lisibilité pour les utilisateurs non techniques, documentation utile et capacité à maintenir l’application après livraison.
+Mon point fort est ma capacité à transformer un besoin réel en produit utilisable. Je peux échanger avec les utilisateurs, comprendre leur workflow, produire des maquettes, concevoir l’architecture, structurer les données, développer l’application, tester, documenter et accompagner la mise en service.
 
-Je travaille principalement sur des architectures web pour leur simplicité de déploiement en environnement fermé, mais je garde une vraie appétence pour le développement natif en C++ / GTK / Qt, notamment pour les outils locaux, offline, orientés visualisation ou nécessitant plus de maîtrise bas niveau.
+Je travaille aujourd’hui dans un contexte public / santé, où les logiciels doivent être sobres, maintenables, compréhensibles, traçables et compatibles avec des contraintes fortes de confidentialité et de déploiement.
+
+En parallèle, je renforce fortement mon portfolio C++ autour de sujets plus proches du logiciel industriel : **sockets Linux, protocoles texte/binaires, télémétrie, simulateurs de drivers, files multithreadées, formats binaires performants, replay tools, CLI et tests automatisés**.
 
 ---
 
 ## Positionnement technique
 
-| Axe | Ce que je sais faire |
+| Axe | Ce que je sais apporter |
 |---|---|
-| Applications métier | Transformer un besoin utilisateur en interface, workflow, droits, exports, documentation et support. |
-| Frontend | Construire des interfaces web claires en JavaScript/TypeScript, React ou frontend vanilla selon les contraintes. |
-| Backend / API | Concevoir des routes, services, middleware, sessions, validations, exports et traitements de données. |
-| Données | Manipuler Excel/CSV/JSON/PostgreSQL, normaliser des fichiers sources et produire des données exploitables. |
-| Santé / environnement sensible | Travailler avec des contraintes de confidentialité, traçabilité, droits, sobriété de déploiement et documentation. |
-| C++ desktop | Développer ou moderniser des applications GTK/Qt, structurer un cœur métier, gérer fichiers, sockets et CMake. |
-| IA / data | Prototyper des outils NLP, extraction d’information, graphes, explicabilité et assistants spécialisés. |
+| **C++ / Linux systems** | C++20, CMake, RAII, smart pointers, sockets, CLI, parsing binaire, CRC, logs, multithreading, files producteur/consommateur. |
+| **Réseau & protocoles** | Serveurs TCP/UDP, protocole commande/contrôle, authentification simple, clients CLI, replay, monitoring HTTP léger. |
+| **Embedded-style / hardware** | Simulateurs de périphériques, protocoles commande/réponse, timeouts, retries, mocks, approche driver, prototypage Arduino Uno. |
+| **Full-stack métier** | JavaScript/TypeScript, React, Node.js, Express, FastAPI, APIs REST, sessions, services, interfaces admin, exports. |
+| **Données** | PostgreSQL, Excel/CSV/JSON, pipelines d’import/export, normalisation, génération XLSX, contrôle de cohérence. |
+| **Conception produit** | Recueil du besoin, interviews utilisateurs, maquettes Excalidraw, workflows, simplification UI/UX, documentation. |
+| **Qualité logicielle** | Tests, CTest, documentation technique, commentaires Doxygen/JSDoc, structure claire, maintenance long terme. |
 
 ---
 
@@ -47,7 +51,9 @@ Je travaille principalement sur des architectures web pour leur simplicité de d
 
 <div align="center">
 
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![C++](https://img.shields.io/badge/C++20-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -56,64 +62,93 @@ Je travaille principalement sur des architectures web pour leur simplicité de d
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Arduino](https://img.shields.io/badge/Arduino_Uno-00979D?style=flat-square&logo=arduino&logoColor=white)
 
 </div>
 
 ---
 
-## Projet professionnel principal : Cap RH+
+## C++ / Linux repositories
 
-[**Cap RH+**](./CAP_RH_PLUS.md) est mon premier vrai gros projet d’entreprise réalisé **de bout en bout** à l’ARS Normandie.
+Ces dépôts sont pensés comme une progression C++ orientée **logiciel système, industriel, réseau, embarqué simulé et monitoring**.
 
-Il s’agit d’une application métier RH développée pour piloter une campagne interne de valorisation. Le projet couvre tout le cycle logiciel : compréhension du besoin, analyse fonctionnelle, conception de l’interface, développement frontend/backend, préparation des données Excel/CSV, gestion des droits, exports XLSX, automatisation des mails, tests, documentation et accompagnement utilisateur.
-
-Ce projet est important dans mon parcours car il ne s’agit pas d’un prototype isolé : c’est un outil construit pour répondre à un besoin réel, avec des utilisateurs, des contraintes de confidentialité, une logique de campagne, des validations, des exports et une mise en production.
-
-La présentation publique est volontairement anonymisée : le code complet, les fichiers de campagne, les données RH, les exports, les logs et les configurations internes ne sont pas publiés.
-
-**Ce que ce projet démontre :**
-
-- capacité à gérer un projet logiciel complet en autonomie ;
-- compréhension de besoins métiers complexes ;
-- développement d’une application web complète sans sur-architecture inutile ;
-- travail en environnement sensible avec données confidentielles ;
-- production de documentation et support utilisateur ;
-- amélioration continue après retours métier.
+| Dépôt | Objectif | Ce que ça démontre |
+|---|---|---|
+| [**cpp-space-telemetry-ground-station**](https://github.com/P-Pix/cpp-space-telemetry-ground-station) | Mini station sol recevant, décodant, validant et rejouant des trames de télémétrie satellite simulées en TCP/UDP. | Trames binaires, CRC, sockets, multithreading, replay, logs, CMake, CLI Linux, culture télémétrie/monitoring. |
+| [**cpp-embedded-device-driver-simulator**](https://github.com/P-Pix/cpp-embedded-device-driver-simulator) | Abstraction C++ de type driver communiquant avec un périphérique embarqué simulé via protocole binaire. | Architecture driver, hardware abstraction, Unix sockets, timeouts, retries, erreurs contrôlées, mocks, simulateur Python. |
+| [**cpp-high-performance-binary-log-recorder**](https://github.com/P-Pix/cpp-high-performance-binary-log-recorder) | Boîte noire logicielle écrivant des événements techniques dans un format binaire performant. | Performance, concurrence, sérialisation binaire, writer asynchrone, export CSV/JSON, benchmark, tests de corruption. |
+| [**cpp-mission-control-protocol-server**](https://github.com/P-Pix/cpp-mission-control-protocol-server) | Serveur TCP multi-clients exposant un protocole simple de commande/contrôle. | Parsing, authentification, état serveur thread-safe, client CLI, streaming, logs, erreurs, endpoint HTTP de monitoring. |
+| [**ScanGUI**](https://github.com/P-Pix/ScanGUI) | Application desktop C++ modernisée avec architecture en couches, API locale et PostgreSQL. | C++ desktop, GTKmm, CMake, HTTP local, filesystem, PostgreSQL, documentation Doxygen. |
 
 ---
 
-## Projets vitrines
+## Projet professionnel principal : Cap RH+
+
+[**Cap RH+**](./CAP_RH_PLUS.md) est mon projet professionnel le plus représentatif : une application métier RH construite **de bout en bout** dans un environnement public / santé.
+
+Le projet couvre tout le cycle logiciel : compréhension du besoin, analyse fonctionnelle, conception des écrans, développement frontend/backend, préparation des données Excel/CSV, gestion des droits, exports XLSX, automatisation de mails, tests, documentation et accompagnement utilisateur.
+
+Ce projet est volontairement présenté de manière anonymisée : les données RH, fichiers internes, exports, logs et paramètres de production ne sont pas publiés.
+
+**Ce que ce projet démontre :**
+
+- autonomie sur un projet logiciel complet ;
+- compréhension de processus métier complexes ;
+- capacité à dialoguer avec des utilisateurs non techniques ;
+- conception UI/UX pragmatique ;
+- gestion de données sensibles ;
+- développement, tests, documentation et support après livraison.
+
+---
+
+## Autres projets vitrines
 
 | Projet | Stack | Ce que le projet montre |
 |---|---|---|
-| [**Cap RH+**](./CAP_RH_PLUS.md) | JavaScript, Node.js, Express, Excel/CSV, API, tests | Projet professionnel end-to-end à l’ARS Normandie : besoin métier, interface, backend, imports, droits, exports, mails, tests, documentation et mise en production. |
-| [**ScanGUI**](https://github.com/P-Pix/ScanGUI) | C++, GTKmm, HTTP local, PostgreSQL, CMake | Modernisation d’un ancien projet desktop : architecture en couches, serveur HTTP C++ local, API REST, indexation PostgreSQL, documentation Doxygen. |
-| [**Core-CHU**](https://github.com/P-Pix/Core-CHU) | Python, FastAPI, TypeScript, PostgreSQL, Docker | Prototype de socle hospitalier modulaire : sécurité, RBAC, modules métier, architecture orientée environnement sensible. |
-| [**ChatLegalGPT**](https://github.com/P-Pix/ChatLegalGPT) | Python, IA générative, interface web | Prototype d’assistant IA spécialisé pour interroger le droit français avec une interface dédiée. |
+| [**Cap RH+**](./CAP_RH_PLUS.md) | JavaScript, Node.js, Express, Excel/CSV, JSON, XLSX, tests | Application professionnelle complète : besoin, UI, backend, droits, exports, mails, tests, documentation, production. |
+| [**Core-CHU**](https://github.com/P-Pix/Core-CHU) | Python, FastAPI, TypeScript, PostgreSQL, Docker | Prototype de socle hospitalier modulaire : sécurité, RBAC, modules métier, architecture en environnement sensible. |
+| [**ChatLegalGPT**](https://github.com/P-Pix/ChatLegalGPT) | Python, IA générative, interface web | Assistant IA expérimental spécialisé dans le question/réponse sur le droit français. |
 | [**Copilote IA médical**](https://github.com/P-Pix/Copilote-IA-de-compr-hension-et-r-daction-de-comptes-rendus-m-dicaux) | Python, React, NLP | Application full-stack d’aide à la compréhension et à la rédaction de comptes rendus médicaux. |
-| [**Modern Paint Local**](https://github.com/P-Pix/Modern_paint_local) | HTML, CSS, JavaScript | Outil frontend-only de manipulation d’images locales, pensé pour fonctionner sans serveur. |
-| [**meta-descripteur-dataset-graphs**](https://github.com/P-Pix/meta-descripteur-dataset-graphs) | Python, graphes, data science | Travaux autour de la caractérisation de datasets de graphes et de l’explicabilité. |
+| [**Modern Paint Local**](https://github.com/P-Pix/Modern_paint_local) | HTML, CSS, JavaScript | Outil frontend-only local de manipulation d’images, pensé pour fonctionner sans backend. |
+| [**meta-descripteur-dataset-graphs**](https://github.com/P-Pix/meta-descripteur-dataset-graphs) | Python, graphes, data science | Travaux autour des datasets de graphes, méta-descripteurs et explicabilité. |
 
 ---
 
 ## Ce que mes projets racontent
 
-### 1. Du besoin métier au logiciel utilisable
+### 1. Je sais construire un logiciel complet
 
-Cap RH+ montre ma capacité à partir d’un besoin métier réel et à livrer un outil complet : interface, backend, scripts de préparation, droits, exports, mails, tests et documentation. C’est l’axe le plus représentatif de mon profil professionnel actuel.
+Je ne me limite pas à une fonctionnalité isolée. Mes projets montrent une capacité à partir d’un besoin, produire une conception, choisir une architecture adaptée, développer, tester, documenter et livrer un outil utilisable.
 
-### 2. Une culture technique hybride
+### 2. Je développe un socle C++ solide
 
-Je ne me limite pas à un seul type de développement. Je peux travailler sur une application web métier, une API, un pipeline de données, un prototype IA ou une application desktop native. Cette polyvalence me permet de choisir une solution adaptée au contexte plutôt que d’imposer une stack unique.
+Mes derniers dépôts C++ ciblent des sujets concrets : réseau, protocoles, fichiers binaires, CRC, multithreading, performance, drivers simulés, monitoring, clients CLI et tests. L’objectif est de progresser vers du développement C++ plus industriel et plus proche du système.
 
-### 3. Des projets orientés santé et données
+### 3. Je garde une vision full-stack et produit
 
-Plusieurs projets sont liés à la santé, à l’aide à la décision, à l’analyse de documents ou à la structuration de données. J’accorde une importance particulière à la confidentialité, à la traçabilité, à la qualité des données et à l’utilisabilité par des profils non techniques.
+Je peux travailler sur des sujets bas niveau, mais je garde une forte capacité full-stack : interfaces, API, bases de données, workflows, exports, documentation, support et compréhension métier.
 
-### 4. Une attention à la maintenabilité
+### 4. Je comprends les environnements contraints
 
-J’accorde beaucoup d’importance aux README, à la documentation technique, aux commentaires de fonctions, à la séparation des responsabilités et à la lisibilité du code. Un projet utile doit rester compréhensible plusieurs mois après sa livraison.
+Mon expérience en santé publique m’a appris à prendre au sérieux la confidentialité, la traçabilité, la simplicité de déploiement, la robustesse, les données imparfaites et la maintenabilité.
+
+### 5. J’ai une curiosité hardware / embarqué
+
+J’ai pratiqué le prototypage sur **Arduino Uno** et je construis des projets C++ de simulation hardware pour renforcer ma compréhension des communications bas niveau : commandes, réponses binaires, timeouts, retries, erreurs et abstraction de périphériques.
+
+---
+
+## Ce que je recherche techniquement
+
+Je veux continuer à progresser sur des projets qui mélangent :
+
+- C++ moderne et architecture propre ;
+- Linux, CLI, sockets et services réseau ;
+- protocoles texte/binaires ;
+- télémétrie, monitoring, replay et logs ;
+- multithreading, performance et robustesse ;
+- interaction avec périphériques, embarqué ou hardware simulé ;
+- full-stack métier quand le produit doit aussi être exploitable par des utilisateurs.
 
 ---
 
@@ -121,18 +156,21 @@ J’accorde beaucoup d’importance aux README, à la documentation technique, a
 
 - Master informatique, parcours **Intelligence Artificielle, Sciences des Données et Santé**.
 - Expérience en développement d’applications métier dans le secteur public / santé.
-- Projet professionnel end-to-end à l’ARS Normandie avec **Cap RH+**.
-- Intérêt fort pour les architectures sobres : frontend clair, API compréhensible, données structurées, documentation maintenable.
-- Projets personnels autour du C++ desktop, de l’IA, du NLP, des graphes, des outils frontend-only et de l’automatisation.
+- Projet professionnel end-to-end avec **Cap RH+**.
+- Projets C++ récents orientés Linux, réseau, télémétrie, performance et drivers simulés.
+- Expérience de prototypage avec **Arduino Uno**.
+- Intérêt fort pour les architectures maintenables, les environnements sensibles et les logiciels utiles en production.
 
 ---
 
 ## Statistiques GitHub
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=P-Pix&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=P-Pix&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Top languages" />
-</p>
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=P-Pix&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=P-Pix&layout=compact&theme=github_dark&hide_border=true" alt="Langages principaux" />
+
+</div>
 
 ---
 

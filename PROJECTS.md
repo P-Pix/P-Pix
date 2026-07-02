@@ -13,18 +13,18 @@ L’objectif est de montrer un profil capable de faire le pont entre :
 
 ## Lecture rapide
 
-| Projet                                                                                                               | Catégorie            | Pourquoi le regarder                                                                                                              |
-| -------------------------------------------------------------------------------------------------------------------- | -------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
-| [Cap RH+](./CAP_RH_PLUS.md)                                                                                          | Projet professionnel | Projet d’entreprise réalisé end-to-end : besoin métier, UI, backend, imports, exports, mails, tests, documentation et production. |
-| [cpp-space-telemetry-ground-station](https://github.com/P-Pix/cpp-space-telemetry-ground-station)                    | C++ / télémétrie     | Station sol simulée : TCP/UDP, trames binaires, CRC, multithreading, replay et monitoring.                                        |
-| [cpp-embedded-device-driver-simulator](https://github.com/P-Pix/cpp-embedded-device-driver-simulator)                | C++ / driver simulé  | Abstraction driver communiquant avec un périphérique simulé : timeouts, retries, mocks, protocole binaire.                        |
-| [cpp-high-performance-binary-log-recorder](https://github.com/P-Pix/cpp-high-performance-binary-log-recorder)        | C++ / performance    | Boîte noire logicielle : queue producteur/consommateur, writer binaire, export, benchmark, tests de corruption.                   |
-| [cpp-mission-control-protocol-server](https://github.com/P-Pix/cpp-mission-control-protocol-server)                  | C++ / réseau         | Serveur TCP multi-clients avec protocole commande/contrôle, auth, client CLI et monitoring HTTP.                                  |
-| [ScanGUI](https://github.com/P-Pix/ScanGUI)                                                                          | C++ desktop          | Reprise et modernisation d’un projet C++ desktop avec CMake, API locale et PostgreSQL.                                            |
-| [Core-CHU](https://github.com/P-Pix/Core-CHU)                                                                        | Architecture santé   | Prototype de plateforme hospitalière modulaire avec sécurité, RBAC, API et modules métier.                                        |
-| [ChatLegalGPT](https://github.com/P-Pix/ChatLegalGPT)                                                                | IA générative        | Assistant expérimental spécialisé dans le droit français.                                                                         |
-| [Copilote IA médical](https://github.com/P-Pix/Copilote-IA-de-compr-hension-et-r-daction-de-comptes-rendus-m-dicaux) | IA santé             | Application full-stack d’aide à la compréhension et à la rédaction de comptes rendus médicaux.                                    |
-| [Modern Paint Local](https://github.com/P-Pix/Modern_paint_local)                                                    | Outil local          | Application frontend-only de manipulation d’images sans serveur.                                                                  |
+| Projet | Catégorie | Pourquoi le regarder |
+|---|---|---|
+| [Cap RH+](./CAP_RH_PLUS.md) | Projet professionnel | Projet d’entreprise réalisé end-to-end : besoin métier, UI, backend, imports, exports, mails, tests, documentation et production. |
+| [cpp-space-telemetry-ground-station](https://github.com/P-Pix/cpp-space-telemetry-ground-station) | C++ / télémétrie | Station sol simulée : TCP/UDP, trames binaires, CRC, multithreading, replay et monitoring. |
+| [cpp-embedded-device-driver-simulator](https://github.com/P-Pix/cpp-embedded-device-driver-simulator) | C++ / driver simulé | Abstraction driver communiquant avec un périphérique simulé : timeouts, retries, mocks, protocole binaire. |
+| [cpp-high-performance-binary-log-recorder](https://github.com/P-Pix/cpp-high-performance-binary-log-recorder) | C++ / performance | Boîte noire logicielle : queue producteur/consommateur, writer binaire, export, benchmark, tests de corruption. |
+| [cpp-mission-control-protocol-server](https://github.com/P-Pix/cpp-mission-control-protocol-server) | C++ / réseau | Serveur TCP multi-clients avec protocole commande/contrôle, auth, client CLI et monitoring HTTP. |
+| [ScanGUI](https://github.com/P-Pix/ScanGUI) | C++ desktop | Reprise et modernisation d’un projet C++ desktop avec CMake, API locale et PostgreSQL. |
+| [Core-CHU](https://github.com/P-Pix/Core-CHU) | Architecture santé | Prototype de plateforme hospitalière modulaire avec sécurité, RBAC, API et modules métier. |
+| [ChatLegalGPT](https://github.com/P-Pix/ChatLegalGPT) | IA générative | Assistant expérimental spécialisé dans le droit français. |
+| [Copilote IA médical](https://github.com/P-Pix/Copilote-IA-de-compr-hension-et-r-daction-de-comptes-rendus-m-dicaux) | IA santé | Application full-stack d’aide à la compréhension et à la rédaction de comptes rendus médicaux. |
+| [Modern Paint Local](https://github.com/P-Pix/Modern_paint_local) | Outil local | Application frontend-only de manipulation d’images sans serveur. |
 
 ---
 
@@ -204,10 +204,22 @@ Outil frontend-only de manipulation d’images locales, conçu pour fonctionner 
 
 Tous mes dépôts n’ont pas le même niveau de maturité. Certains sont des prototypes, d’autres des projets d’apprentissage ou des expérimentations. Les projets à regarder en priorité sont :
 
-1. **Cap RH+** pour la capacité end-to-end professionnelle (non disponible sur mon GitHub car je ne suis pas propriétaire de ce logiciel) ;
+1. **Cap RH+** pour la capacité end-to-end professionnelle ;
 2. **cpp-space-telemetry-ground-station** pour le C++ réseau/télémétrie ;
 3. **cpp-embedded-device-driver-simulator** pour l’approche driver / hardware simulé ;
 4. **cpp-high-performance-binary-log-recorder** pour la performance et la concurrence ;
 5. **cpp-mission-control-protocol-server** pour le protocole serveur / client ;
 6. **ScanGUI** pour le C++ desktop et la modernisation d’un code existant ;
 7. **Core-CHU** pour l’architecture santé et les environnements sensibles.
+
+---
+
+## Reading guide for recruiters
+
+This profile is intentionally positioned on two complementary tracks:
+
+1. **End-to-end full-stack delivery** — requirements, mockups, architecture, data model, implementation, tests, documentation and user support.
+2. **C++ / Linux / systems progression** — sockets, binary protocols, CRC, multithreading, replay tools, CLI applications, simulated drivers and performance-oriented tooling.
+
+The objective is not to present isolated demos, but to show the ability to understand a domain, design the right technical abstraction and deliver a maintainable piece of software.
+

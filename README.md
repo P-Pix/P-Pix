@@ -25,11 +25,13 @@ Mon profil relie deux univers complémentaires : le **développement full-stack 
 
 Je suis développeur avec un profil hybride : **full-stack**, **C++**, **Linux**, **data / IA**, **PostgreSQL** et **logiciels métier en environnement sensible**.
 
-Mon point fort est ma capacité à transformer un besoin réel en produit utilisable. Je peux échanger avec les utilisateurs, comprendre leur workflow, produire des maquettes, concevoir l’architecture, structurer les données, développer l’application, tester, documenter et accompagner la mise en service.
+Mon socle initial vient du calcul scientifique, de la data science et de l’IA : **Python, NumPy, pandas, SciPy, Matplotlib, PyTorch**, traitement de données, expérimentation, modélisation et analyse. J’ai ensuite élargi ce socle vers le développement full-stack professionnel : conception applicative, architecture, bases de données, API, interfaces, tests, documentation et mise en production.
+
+Mon point fort est ma capacité à **monter rapidement sur un domaine métier ou technique complexe**, à comprendre ses contraintes opérationnelles, puis à le transformer en logiciel maintenable. Je peux échanger avec les utilisateurs, analyser leurs workflows, produire des maquettes, concevoir l’architecture, structurer les données, développer l’application, tester, documenter et accompagner la mise en service.
 
 Je travaille aujourd’hui dans un contexte public / santé, où les logiciels doivent être sobres, maintenables, compréhensibles, traçables et compatibles avec des contraintes fortes de confidentialité et de déploiement.
 
-En parallèle, je renforce fortement mon portfolio C++ autour de sujets plus proches du logiciel industriel : **sockets Linux, protocoles texte/binaires, télémétrie, simulateurs de drivers, files multithreadées, formats binaires performants, replay tools, CLI et tests automatisés**.
+En parallèle, je renforce fortement mon portfolio C++ autour de sujets proches du logiciel industriel : **sockets Linux, protocoles texte/binaires, télémétrie, simulateurs de drivers, files multithreadées, formats binaires performants, replay tools, CLI et tests automatisés**.
 
 ---
 
@@ -41,7 +43,7 @@ En parallèle, je renforce fortement mon portfolio C++ autour de sujets plus pro
 | **Réseau & protocoles** | Serveurs TCP/UDP, protocole commande/contrôle, authentification simple, clients CLI, replay, monitoring HTTP léger. |
 | **Embedded-style / hardware** | Simulateurs de périphériques, protocoles commande/réponse, timeouts, retries, mocks, approche driver, prototypage Arduino Uno. |
 | **Full-stack métier** | JavaScript/TypeScript, React, Node.js, Express, FastAPI, APIs REST, sessions, services, interfaces admin, exports. |
-| **Données** | PostgreSQL, Excel/CSV/JSON, pipelines d’import/export, normalisation, génération XLSX, contrôle de cohérence. |
+| **Données & IA** | Python scientifique, NumPy, pandas, SciPy, Matplotlib, PyTorch, PostgreSQL, Excel/CSV/JSON, pipelines d’import/export. |
 | **Conception produit** | Recueil du besoin, interviews utilisateurs, maquettes Excalidraw, workflows, simplification UI/UX, documentation. |
 | **Qualité logicielle** | Tests, CTest, documentation technique, commentaires Doxygen/JSDoc, structure claire, maintenance long terme. |
 
@@ -55,6 +57,9 @@ En parallèle, je renforce fortement mon portfolio C++ autour de sujets plus pro
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -120,57 +125,40 @@ Ce projet est volontairement présenté de manière anonymisée : les données R
 
 Je ne me limite pas à une fonctionnalité isolée. Mes projets montrent une capacité à partir d’un besoin, produire une conception, choisir une architecture adaptée, développer, tester, documenter et livrer un outil utilisable.
 
-### 2. Je développe un socle C++ solide
+### 2. Je sais apprendre un domaine et le rendre logiciel
+
+Mon parcours m’a demandé de passer du calcul scientifique et de l’IA à des logiciels métier complets, puis à des projets C++/Linux plus système. Cette trajectoire montre une capacité à comprendre rapidement un nouveau domaine, ses contraintes, son vocabulaire et ses risques, puis à les traduire en architecture, écrans, données, API, tests et documentation.
+
+### 3. Je développe un socle C++ solide
 
 Mes derniers dépôts C++ ciblent des sujets concrets : réseau, protocoles, fichiers binaires, CRC, multithreading, performance, drivers simulés, monitoring, clients CLI et tests. L’objectif est de progresser vers du développement C++ plus industriel et plus proche du système.
 
-### 3. Je garde une vision full-stack et produit
+### 4. Je garde une vision full-stack et produit
 
 Je peux travailler sur des sujets bas niveau, mais je garde une forte capacité full-stack : interfaces, API, bases de données, workflows, exports, documentation, support et compréhension métier.
 
-### 4. Je comprends les environnements contraints
+### 5. Je comprends les environnements contraints
 
 Mon expérience en santé publique m’a appris à prendre au sérieux la confidentialité, la traçabilité, la simplicité de déploiement, la robustesse, les données imparfaites et la maintenabilité.
 
-### 5. J’ai une curiosité hardware / embarqué
+### 6. J’ai une curiosité hardware / embarqué
 
-J’ai pratiqué le prototypage sur **Arduino Uno** et je construis des projets C++ de simulation hardware pour renforcer ma compréhension des communications bas niveau : commandes, réponses binaires, timeouts, retries, erreurs et abstraction de périphériques.
-
----
-
-## Ce que je recherche techniquement
-
-Je veux continuer à progresser sur des projets qui mélangent :
-
-- C++ moderne et architecture propre ;
-- Linux, CLI, sockets et services réseau ;
-- protocoles texte/binaires ;
-- télémétrie, monitoring, replay et logs ;
-- multithreading, performance et robustesse ;
-- interaction avec périphériques, embarqué ou hardware simulé ;
-- full-stack métier quand le produit doit aussi être exploitable par des utilisateurs.
+J’ai pratiqué le prototypage sur **Arduino Uno** et je consolide cette curiosité avec des projets C++ simulant des périphériques, des drivers, des protocoles binaires et des échanges bas niveau.
 
 ---
 
-## Parcours résumé
+## Objectif actuel
 
-- Master informatique, parcours **Intelligence Artificielle, Sciences des Données et Santé**.
-- Expérience en développement d’applications métier dans le secteur public / santé.
-- Projet professionnel end-to-end avec **Cap RH+**.
-- Projets C++ récents orientés Linux, réseau, télémétrie, performance et drivers simulés.
-- Expérience de prototypage avec **Arduino Uno**.
-- Intérêt fort pour les architectures maintenables, les environnements sensibles et les logiciels utiles en production.
+Continuer à évoluer vers des postes de développement logiciel où se croisent :
 
----
-
-## Statistiques GitHub
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=P-Pix&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=P-Pix&layout=compact&theme=github_dark&hide_border=true" alt="Langages principaux" />
-
-</div>
+- C++ moderne ;
+- Linux ;
+- réseau et protocoles ;
+- performance ;
+- outils CLI ;
+- logiciels industriels ou embarqués ;
+- applications métier robustes ;
+- conception de bout en bout.
 
 ---
 
@@ -178,7 +166,6 @@ Je veux continuer à progresser sur des projets qui mélangent :
 
 <div align="center">
 
-[![Email](image/bxl-mail.svg)](mailto:lemonnier.guillaume.pro@gmail.com)
 [![GitHub](image/bxl-github.svg)](https://github.com/P-Pix)
 [![LinkedIn](image/bxl-linkedin.svg)](https://www.linkedin.com/in/lemonnier-guillaume/)
 

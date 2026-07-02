@@ -1,18 +1,14 @@
 # Profile update notes
 
-This version repositions the GitHub profile around three messages:
+This version strengthens the GitHub profile around three complementary messages:
 
-1. **End-to-end full-stack developer**  
-   The profile clearly says that the work covers requirements, UI/UX, architecture, data, backend, frontend, tests, documentation and support.
+1. **Full-stack end-to-end delivery**  
+   The profile presents Guillaume as someone able to transform a real business need into a complete, usable and maintainable application: requirements, UI/UX, architecture, data model, implementation, tests, documentation, deployment and support.
 
-2. **C++20 / Linux / industrial systems direction**  
-   The new C++ repositories are presented as a coherent portfolio: telemetry, simulated drivers, binary logging and command/control server.
+2. **C++ / Linux / systems progression**  
+   The C++ repositories are presented as a coherent portfolio around networking, binary protocols, telemetry, multithreading, simulated drivers, performance tooling, CLI applications and automated tests.
 
-3. **Embedded and hardware curiosity without narrowing the profile too much**  
-   Arduino Uno and simulated hardware are mentioned, but the profile remains open to full-stack, data, healthcare, product and software engineering roles.
+3. **Fast domain ramp-up without sounding generic**  
+   The profile avoids vague wording such as "I learn fast" and instead uses a professional formulation: quickly understanding complex business or technical domains, modeling their constraints and turning them into reliable software.
 
-Recommended GitHub profile bio:
-
-```text
-Full-stack developer building end-to-end business apps and C++20/Linux system-oriented projects: telemetry, simulated drivers, binary logging, protocol servers. Healthcare/data background, Arduino Uno prototyping.
-```
+The wording stays open enough for full-stack recruiters, while making the C++/Linux/systems direction visible for industrial software roles.

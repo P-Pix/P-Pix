@@ -1,23 +1,12 @@
 # Suggested pinned repositories
 
-Recommended pinned repositories for a recruiter-facing GitHub profile:
+Balanced selection for recruiters (set manually on GitHub):
 
-1. **cpp-space-telemetry-ground-station**  
-   Shows C++20, Linux sockets, telemetry frames, CRC, replay, multithreading and monitoring culture.
+1. [Space telemetry ground station](https://github.com/P-Pix/cpp-space-telemetry-ground-station)
+2. [Embedded device driver simulator](https://github.com/P-Pix/cpp-embedded-device-driver-simulator)
+3. [ScanGUI](https://github.com/P-Pix/ScanGUI)
+4. [Core-CHU](https://github.com/P-Pix/Core-CHU)
+5. [Medical AI copilot](https://github.com/P-Pix/Copilote-IA-de-compr-hension-et-r-daction-de-comptes-rendus-m-dicaux)
+6. [Graph dataset meta-descriptors](https://github.com/P-Pix/meta-descripteur-dataset-graphs)
 
-2. **cpp-embedded-device-driver-simulator**  
-   Shows driver-style abstraction, binary command protocol, Unix sockets, timeouts, retries, mocks and simulated hardware.
-
-3. **cpp-high-performance-binary-log-recorder**  
-   Shows performance, producer/consumer queues, binary serialization, asynchronous writing, benchmark and data integrity tests.
-
-4. **cpp-mission-control-protocol-server**  
-   Shows TCP multi-client server, command/control protocol, authentication, CLI client, streaming and HTTP monitoring.
-
-5. **Core-CHU**  
-   Shows full-stack architecture, healthcare context, FastAPI, TypeScript, PostgreSQL, Docker, RBAC and modular product thinking.
-
-6. **Cap RH+ / documentation repository or profile link**  
-   Shows real professional end-to-end delivery: requirements, UI/UX, business workflows, exports, permissions, tests and support.
-
-Alternative if Cap RH+ cannot be public: pin **ScanGUI** to keep a visible C++ desktop project.
+For a systems-heavy application, replace the graph project with the binary log recorder.

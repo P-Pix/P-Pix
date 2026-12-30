@@ -1,84 +1,81 @@
 <div align="center">
 
-<img src="./image/banner.svg" alt="Guillaume Lemonnier — Software Developer" width="100%" />
+<img src="./image/banner.svg" alt="Guillaume Lemonnier — Software development, systems, applications, data and AI" width="100%" />
 
-<img src="./image/PP.png" alt="Guillaume Lemonnier" width="96" />
+# Guillaume Lemonnier — Développeur logiciel
 
-# Développeur logiciel
+**Caen, Normandie · C++ / Linux · Python / IA · Full-stack · PostgreSQL**
 
-**C++ / Linux · Python / AI · Full-stack · PostgreSQL**
+[Portfolio et démonstrations](https://p-pix.github.io/) · [LinkedIn](https://www.linkedin.com/in/lemonnier-guillaume/) · [Contact](mailto:lemonnier.guillaume.pro@gmail.com)
 
-[Portfolio](https://p-pix.github.io/) · [LinkedIn](https://www.linkedin.com/in/lemonnier-guillaume/) · [Email](mailto:lemonnier.guillaume.pro@gmail.com)
-
-[Français](./lang/README.fr.md) · [English](./lang/README.en.md) · [Español](./lang/README.es.md)
+Français · [English](./lang/README.en.md) · [Español](./lang/README.es.md)
 
 </div>
 
-Je développe des applications métier dans le secteur public et de la santé, et des projets personnels C++ orientés systèmes Linux. Mon master en informatique, IA et sciences des données appliquées à la santé complète cette expérience de développement.
+Je développe des applications métier dans le secteur public de la santé, de l'analyse du besoin à la mise en service. En parallèle, mes projets personnels en C++ sous Linux explorent les réseaux, les protocoles binaires, la concurrence et les interfaces matérielles simulées. Je suis diplômé d'un master informatique spécialisé en intelligence artificielle, sciences des données et santé.
 
-## Projets sélectionnés
+## Projets à découvrir
 
-### C++ / systèmes et industrie
+### C++20, Linux et systèmes industriels
 
-**[Space telemetry ground station](https://github.com/P-Pix/cpp-space-telemetry-ground-station)** — `C++20 · TCP/UDP · CRC · replay`  
-Station sol pour décoder, vérifier et rejouer des trames de télémétrie simulées.
+**[Space Telemetry Ground Station](https://github.com/P-Pix/cpp-space-telemetry-ground-station)** · Station sol de télémétrie simulée
 
-**[Embedded device driver simulator](https://github.com/P-Pix/cpp-embedded-device-driver-simulator)** — `C++20 · Unix sockets · Python · mocks`  
-Simulation de périphérique et abstraction driver : délais, reprises et erreurs de communication.
+Acquisition TCP/UDP ou relecture STGF, validation CRC-32, décodage multithread et restitution ordonnée des données. Un projet personnel de simulation, sans réception radio ni garantie temps réel dur.
 
-**[Binary log recorder](https://github.com/P-Pix/cpp-high-performance-binary-log-recorder)** — `C++20 · concurrency · binary I/O`  
-Enregistrement asynchrone d’événements, sérialisation et tests de corruption.
+<a href="https://p-pix.github.io/src/html/projet-telemetrie.html"><img src="./image/telemetry-pipeline.svg" alt="Acquisition TCP/UDP ou rejeu STGF, file de trames, workers de validation CRC et décodage, réordonnancement puis export CSV/JSON" width="100%" /></a>
 
-**[Mission control protocol server](https://github.com/P-Pix/cpp-mission-control-protocol-server)** — `C++20 · TCP · CLI · HTTP`  
-Serveur multiclient de commande et contrôle avec client CLI et supervision.
+[Code et tests](https://github.com/P-Pix/cpp-space-telemetry-ground-station) · [Architecture et vidéo](https://p-pix.github.io/src/html/projet-telemetrie.html) · [Essayer la démo C++ / WebAssembly](https://p-pix.github.io/demos/index.html?demo=telemetry)
 
-**[ScanGUI](https://github.com/P-Pix/ScanGUI)** — `C++ · GTKmm · PostgreSQL`  
-Application desktop modernisée avec architecture en couches et API locale.
+| Projet | Sujet technique |
+|---|---|
+| [Linux Hardware Bus Driver Simulator](https://github.com/P-Pix/cpp-linux-hardware-bus-driver-simulator) | Driver utilisateur C++20, transport abstrait, périphérique Python simulé, CRC, délais et reprises |
+| [Embedded Device Driver Simulator](https://github.com/P-Pix/cpp-embedded-device-driver-simulator) | Abstraction de périphérique, sockets Unix et mocks |
+| [Binary Log Recorder](https://github.com/P-Pix/cpp-high-performance-binary-log-recorder) | Producteurs/consommateur, format binaire, écriture asynchrone, tests de corruption |
+| [Mission Control Protocol Server](https://github.com/P-Pix/cpp-mission-control-protocol-server) | Serveur TCP multiclient, protocole de commande, CLI et supervision HTTP |
 
+### Python, intelligence artificielle et informatique de santé
 
-### Python / IA / santé
+| Projet | Sujet technique |
+|---|---|
+| [Copilote IA médical](https://github.com/P-Pix/Copilote-IA-de-compr-hension-et-r-daction-de-comptes-rendus-m-dicaux) | Prototype Python / React / NLP d'aide à la compréhension et à la rédaction de comptes rendus médicaux |
+| [Graph Dataset Meta-descriptors](https://github.com/P-Pix/meta-descripteur-dataset-graphs) | Caractérisation de jeux de données de graphes, Python, data science et explicabilité |
+| [ChatLegalGPT](https://github.com/P-Pix/ChatLegalGPT) | Assistant expérimental de questions-réponses spécialisé dans le droit français |
 
-**[Core-CHU](https://github.com/P-Pix/Core-CHU)** — `Python · FastAPI · TypeScript · PostgreSQL`  
-Prototype de plateforme hospitalière modulaire avec gestion des habilitations.
+### Full-stack, applications desktop et bases de données
 
-**[Medical AI copilot](https://github.com/P-Pix/Copilote-IA-de-compr-hension-et-r-daction-de-comptes-rendus-m-dicaux)** — `Python · React · NLP`  
-Prototype d’aide à la compréhension et à la rédaction de comptes rendus médicaux.
+| Projet | Sujet technique |
+|---|---|
+| [Core-CHU](https://github.com/P-Pix/Core-CHU) | Prototype de plateforme hospitalière modulaire : FastAPI, TypeScript, PostgreSQL et contrôle d'accès |
+| [ScanGUI](https://github.com/P-Pix/ScanGUI) | Application desktop C++ / GTKmm, API locale, architecture en couches et PostgreSQL |
+| [Cap RH+](./CAP_RH_PLUS.md) | Étude de cas professionnelle : conception métier, JavaScript, Node.js, Express, exports et notifications |
+| [Modern Paint Local](https://github.com/P-Pix/Modern_paint_local) | Manipulation d'images dans le navigateur, sans backend |
 
-**[Graph dataset meta-descriptors](https://github.com/P-Pix/meta-descripteur-dataset-graphs)** — `Python · data science`  
-Travaux sur les jeux de données de graphes, leurs descripteurs et leur explicabilité.
-
-**[ChatLegalGPT](https://github.com/P-Pix/ChatLegalGPT)** — `Python · generative AI`  
-Assistant expérimental de questions-réponses sur le droit français.
-
-[Tous les projets](./PROJECTS.md)
+[Catalogue détaillé des projets](./PROJECTS.md)
 
 ## Expérience professionnelle
 
 **ARS Normandie — Développeur logiciel**
 
-**ARSENE** — Application RH interne : agents, postes, affectations, mouvements et alertes. Architecture React, NestJS et PostgreSQL ; conception et développement de bout en bout.
+Développement de logiciels métier internes : analyse des besoins, architecture applicative, modélisation des données, interfaces, API, tests, documentation et accompagnement des utilisateurs.
 
-**[Cap RH+](./CAP_RH_PLUS.md)** — Application de gestion de campagne RH : habilitations, workflows, exports et notifications.
+- Application de gestion RH : React, TypeScript, NestJS et PostgreSQL ; agents, postes, affectations et mouvements.
+- Cap RH+ : application de campagne RH, habilitations, workflows, exports XLSX et notifications.
 
-Les projets professionnels sont présentés sans code interne ni données de production. Les projets personnels sont distincts des réalisations professionnelles.
+Les projets professionnels sont distincts des projets personnels. Aucun code interne ni donnée de production n'est publié ici. Les prototypes de santé et les simulations industrielles ne sont pas des produits qualifiés pour un usage clinique ou opérationnel.
 
-## Compétences
+## Compétences techniques
 
-| | |
+| Domaine | Technologies et pratiques |
 |---|---|
-| **Systems** | C++17/20, Linux, CMake, RAII, TCP/UDP, multithreading, binary protocols |
-| **Data & AI** | Python, NumPy, pandas, SciPy, PyTorch, NLP |
-| **Full-stack** | TypeScript, React, NestJS, Node.js, Express, FastAPI, REST |
-| **Databases** | PostgreSQL, SQL, data modeling, transactions, CSV/XLSX |
-| **Desktop & hardware** | GTKmm, Arduino Uno, device simulation |
-| **Engineering** | Git, tests, CTest, documentation, deployment |
+| C++ et systèmes | C++17/20, Linux, POSIX, CMake, RAII, threads, TCP/UDP, formats binaires |
+| Python et IA | Python, NumPy, pandas, SciPy, PyTorch, NLP |
+| Web et API | TypeScript, React, NestJS, Node.js, Express, FastAPI, REST |
+| Bases de données | PostgreSQL, SQL, modélisation relationnelle, transactions, CSV/XLSX |
+| Desktop et matériel | GTKmm, Arduino Uno, simulation de périphériques |
+| Ingénierie | Git, tests unitaires et d'intégration, documentation, déploiement |
 
-Formation : master informatique — IA, sciences des données et santé.
+**Formation :** master informatique — intelligence artificielle, sciences des données et santé.
 
 ---
 
-<div align="center">
-
-[Portfolio](https://p-pix.github.io/) · [LinkedIn](https://www.linkedin.com/in/lemonnier-guillaume/) · [GitHub](https://github.com/P-Pix)
-
-</div>
+[Portfolio](https://p-pix.github.io/) · [Laboratoire C++ interactif](https://p-pix.github.io/demos/index.html?demo=telemetry) · [LinkedIn](https://www.linkedin.com/in/lemonnier-guillaume/)

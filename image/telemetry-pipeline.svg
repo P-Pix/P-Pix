@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="206" viewBox="0 0 1000 206" role="img" aria-labelledby="title desc">
+  <title id="title">Simulated satellite telemetry processing pipeline</title>
+  <desc id="desc">Network TCP or UDP and STGF replay feed an input queue. C++ workers validate and decode frames; a single ordered writer exports CSV or JSON.</desc>
+  <rect x="1" y="1" width="998" height="204" rx="12" fill="#101e30" stroke="#34546b"/>
+  <g font-family="DejaVu Sans, sans-serif">
+    <text x="24" y="30" font-size="13" font-weight="bold" letter-spacing="1.5" fill="#62d4c6">STGS / SOFTWARE SIMULATION</text>
+    <text x="976" y="30" font-size="13" text-anchor="end" fill="#b9cddd">C++20 / Linux</text>
+    <g fill="#182c43" stroke="#476783" stroke-width="1.2">
+      <rect x="24" y="52" width="155" height="53" rx="6"/>
+      <rect x="24" y="119" width="155" height="53" rx="6"/>
+      <rect x="222" y="79" width="155" height="72" rx="6"/>
+      <rect x="418" y="79" width="155" height="72" rx="6"/>
+      <rect x="614" y="79" width="155" height="72" rx="6"/>
+      <rect x="810" y="79" width="166" height="72" rx="6" stroke="#62d4c6"/>
+    </g>
+    <g fill="#f5f8fc" font-size="18" font-weight="bold" text-anchor="middle">
+      <text x="101.5" y="74">Network</text>
+      <text x="101.5" y="141">Replay</text>
+      <text x="299.5" y="109">Input queue</text>
+      <text x="495.5" y="109">Workers</text>
+      <text x="691.5" y="109">Writer</text>
+      <text x="893" y="109">Outputs</text>
+    </g>
+    <g fill="#b9cddd" font-size="14" text-anchor="middle">
+      <text x="101.5" y="93">TCP / UDP</text>
+      <text x="101.5" y="160">STGF file</text>
+      <text x="299.5" y="130">Raw frames</text>
+      <text x="495.5" y="130">CRC + decoding</text>
+      <text x="691.5" y="130">Sequence order</text>
+      <text x="893" y="130">CSV / JSON</text>
+    </g>
+    <g stroke="#62d4c6" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M179 78.5 H198 V115 H216 M179 145.5 H198 V115 M210 109 L216 115 L210 121"/>
+      <path d="M377 115 H412 M406 109 L412 115 L406 121"/>
+      <path d="M573 115 H608 M602 109 L608 115 L602 121"/>
+      <path d="M769 115 H804 M798 109 L804 115 L798 121"/>
+    </g>
+    <text x="24" y="191" font-size="12" fill="#b9cddd">Architecture overview / simulated data, no RF acquisition</text>
+  </g>
+</svg>

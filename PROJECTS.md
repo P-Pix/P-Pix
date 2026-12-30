@@ -11,12 +11,13 @@ L’objectif est de montrer un profil capable de faire le pont entre :
 
 ---
 
-## Lecture rapide
+## Lecture rapide — Guillaume Lemonnier, développeur logiciel à Caen
 
 | Projet | Catégorie | Pourquoi le regarder |
 |---|---|---|
 | [Cap RH+](./CAP_RH_PLUS.md) | Projet professionnel | Projet d’entreprise réalisé end-to-end : besoin métier, UI, backend, imports, exports, mails, tests, documentation et production. |
 | [cpp-space-telemetry-ground-station](https://github.com/P-Pix/cpp-space-telemetry-ground-station) | C++ / télémétrie | Station sol simulée : TCP/UDP, trames binaires, CRC, multithreading, replay et monitoring. |
+| [cpp-linux-hardware-bus-driver-simulator](https://github.com/P-Pix/cpp-linux-hardware-bus-driver-simulator) | C++ / simulation matérielle | Driver utilisateur C++20, transport abstrait, protocole binaire et périphérique Python simulé. |
 | [cpp-embedded-device-driver-simulator](https://github.com/P-Pix/cpp-embedded-device-driver-simulator) | C++ / driver simulé | Abstraction driver communiquant avec un périphérique simulé : timeouts, retries, mocks, protocole binaire. |
 | [cpp-high-performance-binary-log-recorder](https://github.com/P-Pix/cpp-high-performance-binary-log-recorder) | C++ / performance | Boîte noire logicielle : queue producteur/consommateur, writer binaire, export, benchmark, tests de corruption. |
 | [cpp-mission-control-protocol-server](https://github.com/P-Pix/cpp-mission-control-protocol-server) | C++ / réseau | Serveur TCP multi-clients avec protocole commande/contrôle, auth, client CLI et monitoring HTTP. |
@@ -48,7 +49,15 @@ Mini station sol qui reçoit, décode, vérifie et rejoue des trames de télém�
 - logs et exports ;
 - tests du parser et des erreurs de trame.
 
-➡️ [Voir le dépôt](https://github.com/P-Pix/cpp-space-telemetry-ground-station)
+[Voir le dépôt](https://github.com/P-Pix/cpp-space-telemetry-ground-station) · [Étude de cas et vidéo](https://p-pix.github.io/src/html/projet-telemetrie.html) · [Démonstration interactive C++ / WebAssembly](https://p-pix.github.io/demos/index.html?demo=telemetry)
+
+### cpp-linux-hardware-bus-driver-simulator
+
+**Stack :** C++20, Linux, sockets Unix, Python, CMake et CTest.
+
+Driver en espace utilisateur et périphérique simulé. La couche de transport abstraite permet de tester le codec binaire, les réponses, les délais et les reprises sans matériel physique. Le dépôt ne contient pas de pilote noyau ni d'implémentation réelle d'un bus UART, SPI ou I2C.
+
+[Voir le dépôt](https://github.com/P-Pix/cpp-linux-hardware-bus-driver-simulator)
 
 ### cpp-embedded-device-driver-simulator
 
@@ -66,7 +75,7 @@ Projet de simulation hardware : un périphérique embarqué simulé répond à d
 - mock transport pour tester la couche driver ;
 - lien avec une culture embarquée / hardware.
 
-➡️ [Voir le dépôt](https://github.com/P-Pix/cpp-embedded-device-driver-simulator)
+[Voir le dépôt](https://github.com/P-Pix/cpp-embedded-device-driver-simulator)
 
 ### cpp-high-performance-binary-log-recorder
 
@@ -84,7 +93,7 @@ Boîte noire logicielle qui reçoit des événements techniques depuis plusieurs
 - tests de cohérence et de corruption ;
 - réflexion performance et robustesse.
 
-➡️ [Voir le dépôt](https://github.com/P-Pix/cpp-high-performance-binary-log-recorder)
+[Voir le dépôt](https://github.com/P-Pix/cpp-high-performance-binary-log-recorder)
 
 ### cpp-mission-control-protocol-server
 
@@ -103,7 +112,7 @@ Serveur C++ multi-clients exposant un protocole simple de commande/contrôle : c
 - endpoint HTTP de monitoring ;
 - tests du parser et des scénarios métier.
 
-➡️ [Voir le dépôt](https://github.com/P-Pix/cpp-mission-control-protocol-server)
+[Voir le dépôt](https://github.com/P-Pix/cpp-mission-control-protocol-server)
 
 ### ScanGUI
 
@@ -121,7 +130,7 @@ ScanGUI est un projet C++ desktop repris et modernisé : architecture en couches
 - PostgreSQL ;
 - reprise et refactorisation d’un ancien code.
 
-➡️ [Voir le dépôt](https://github.com/P-Pix/ScanGUI)
+[Voir le dépôt](https://github.com/P-Pix/ScanGUI)
 
 ---
 
@@ -148,7 +157,7 @@ Le projet est présenté publiquement sous forme d’étude de cas anonymisée. 
 - tests, documentation et accompagnement utilisateur ;
 - autonomie de la conception à la production.
 
-➡️ [Lire l’étude de cas Cap RH+](./CAP_RH_PLUS.md)
+[Lire l’étude de cas Cap RH+](./CAP_RH_PLUS.md)
 
 ---
 
@@ -160,7 +169,7 @@ Le projet est présenté publiquement sous forme d’étude de cas anonymisée. 
 
 Prototype de plateforme hospitalière modulaire. Le projet explore une architecture logicielle pensée pour des environnements sensibles : modules métier, sécurité, RBAC, séparation des responsabilités, documentation, qualité de code et évolutivité.
 
-➡️ [Voir le dépôt Core-CHU](https://github.com/P-Pix/Core-CHU)
+[Voir le dépôt Core-CHU](https://github.com/P-Pix/Core-CHU)
 
 ### Copilote IA médical
 
@@ -168,7 +177,7 @@ Prototype de plateforme hospitalière modulaire. Le projet explore une architect
 
 Application d’aide à la compréhension et à la rédaction de comptes rendus médicaux. Le projet combine interface utilisateur, traitement automatique du langage et structuration d’informations spécialisées.
 
-➡️ [Voir le dépôt](https://github.com/P-Pix/Copilote-IA-de-compr-hension-et-r-daction-de-comptes-rendus-m-dicaux)
+[Voir le dépôt](https://github.com/P-Pix/Copilote-IA-de-compr-hension-et-r-daction-de-comptes-rendus-m-dicaux)
 
 ### ChatLegalGPT
 
@@ -176,7 +185,7 @@ Application d’aide à la compréhension et à la rédaction de comptes rendus 
 
 Assistant expérimental spécialisé dans le question/réponse sur le droit français.
 
-➡️ [Voir le dépôt ChatLegalGPT](https://github.com/P-Pix/ChatLegalGPT)
+[Voir le dépôt ChatLegalGPT](https://github.com/P-Pix/ChatLegalGPT)
 
 ### meta-descripteur-dataset-graphs
 
@@ -184,7 +193,7 @@ Assistant expérimental spécialisé dans le question/réponse sur le droit fran
 
 Projet autour de la caractérisation de datasets de graphes à l’aide de méta-descripteurs. Il s’inscrit dans mon parcours IA/data et mes travaux autour de l’explicabilité.
 
-➡️ [Voir le dépôt](https://github.com/P-Pix/meta-descripteur-dataset-graphs)
+[Voir le dépôt](https://github.com/P-Pix/meta-descripteur-dataset-graphs)
 
 ---
 
@@ -196,7 +205,7 @@ Projet autour de la caractérisation de datasets de graphes à l’aide de méta
 
 Outil frontend-only de manipulation d’images locales, conçu pour fonctionner sans backend.
 
-➡️ [Voir le dépôt Modern Paint Local](https://github.com/P-Pix/Modern_paint_local)
+[Voir le dépôt Modern Paint Local](https://github.com/P-Pix/Modern_paint_local)
 
 ---
 
